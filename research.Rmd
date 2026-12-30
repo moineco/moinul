@@ -135,33 +135,47 @@ knitr::opts_chunk$set(message=FALSE,warning=FALSE, cache=TRUE)
 
 Please find my working papers from [RePEc](https://ideas.repec.org/s/kch/wpaper.html) and [Social Design Engineering Series (SDES)](https://www.souken.kochi-tech.ac.jp/seido/workingpaper.html).
 
-1.  Sharofiddinov, H., [**Islam, M.**]{.underline}, Yutaka, K., and Kotani, K. Input-price uncertainty and land allocation decisions by farmers, Working Papers [SDES-2025-12](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2025-12.pdf), Kochi University of Technology, School of Economics and Management, 2025.
+1.  Htike, M., [**Islam, M.**]{.underline}, and Kakinaka, M. Green innovation and carbon emissions in manufacturing and construction: Heterogeneous associations across advanced and emerging economies, Working Papers [SDES-2026-12](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2026-12.pdf), Kochi University of Technology, School of Economics and Management, 2026.
 
-2.  Tomohiro, S., [**Islam, M.**]{.underline}, and Kotani, K. People’s preferences for future development scenarios in Miyako Island, Japan, Working Papers [SDES-2025-11](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2025-11.pdf), Kochi University of Technology, School of Economics and Management, 2025.
+2.  Asma, K., [**Islam, M.**]{.underline}, Saijo, T., and Kotani, K. Future design and sustainable agriculture, Working Papers [SDES-2026-10](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2026-10.pdf), Kochi University of Technology, School of Economics and Management, 2026.
 
-3.  [**Islam, M.**]{.underline}, Hagimoto, N., Timilsina, R., and Kotani, K. Accountability for future generations, Working Papers [SDES-2025-10](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2025-10.pdf), Kochi University of Technology, School of Economics and Management, 2025.
+3.  [**Islam, M.**]{.underline}, Asma, K., Saijo, T., and Kotani, K. Can future design persistently improve indoor air quality?, Working Papers [SDES-2026-9](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2026-9.pdf), Kochi University of Technology, School of Economics and Management, 2026.
 
-4.  Ovsiannikov, K., [**Islam, M.**]{.underline}, and Kotani, K. Median voting and intergenerational sustainability under intragenerational inequality, Working Papers [SDES-2025-7](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2025-7.pdf), Kochi University of Technology, School of Economics and Management, 2025.
+4.  Ovsiannikov, K., [**Islam, M.**]{.underline}, and Kotani, K. Median voting and intergenerational sustainability under intragenerational inequality, Working Papers [SDES-2026-6](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2026-6.pdf), Kochi University of Technology, School of Economics and Management, 2026.
 
-5.  Asma, K., [**Islam, M.**]{.underline}, Saijo, T., and Kotani, K. A future design social experiment for sustainable agricultural production, Working Papers [SDES-2025-3](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2025-3.pdf), Kochi University of Technology, School of Economics and Management, 2025.
+5.  [**Islam, M.**]{.underline}, Hagimoto, N., Timilsina, R., and Kotani, K. Accountability for future generations toward resource sustainability, Working Papers [SDES-2026-5](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2026-5.pdf), Kochi University of Technology, School of Economics and Management, 2026.
 
-6.  Nasu, Y., Tawhidul, I., [**Islam, M.**]{.underline}, and Kotani, K. Intragenerational inequality and intergenerational sustainability, Working Papers [SDES-2024-7](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2024-7.pdf), Kochi University of Technology, School of Economics and Management, 2024.
+6.  [**Islam, M.**]{.underline}, Nasu, Y., Tanaka, K., Tawhidul, I., and Kotani, K. Intragenerational inequality and intergenerational sustainability: Experimental evidence from an intergenerational goods game, Working Papers [SDES-2026-4](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2026-4.pdf), Kochi University of Technology, School of Economics and Management, 2026.
 
-7.  Rahman, M., Asma, K., [**Islam, M.**]{.underline}, and Kotani, K. Drivers for sustainable food purchase intentions: Prosocial attitudes for future generations and environmental concerns, Working Papers [SDES-2024-5](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2024-5.pdf), Kochi University of Technology, School of Economics and Management, 2024.
+7.  Siminpour, R., [**Islam, M.**]{.underline}, and Kotani, K. How does government effectiveness matter for revenue diversification?, Working Papers [SDES-2026-2](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2026-2.pdf), Kochi University of Technology, School of Economics and Management, 2026.
 
-8.  Rahman, M., Asma, K., [**Islam, M.**]{.underline}, Saijo, T., and Kotani, K. Does future design induce people to make a persistent change to sustainable food consumption?, Working Papers [SDES-2024-4](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2024-4.pdf), Kochi University of Technology, School of Economics and Management, 2024.
+8.  Sharofiddinov, H., [**Islam, M.**]{.underline}, Yutaka, K., and Kotani, K. Input-price uncertainty and land allocation decisions by farmers, Working Papers [SDES-2025-12](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2025-12.pdf), Kochi University of Technology, School of Economics and Management, 2025.
 
-9.  Husniddin, S., [**Islam, M.**]{.underline}, and Kotani, K. Farm sizes and adaptation responses to climate change in agriculture: A reflection of Tajikistan’s farming culture and history. Working Papers [SDES-2024-2](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2024-2.pdf), Kochi University of Technology, School of Economics and Management, 2024.
+9.  Tomohiro, S., [**Islam, M.**]{.underline}, and Kotani, K. People’s preferences for future development scenarios in Miyako Island, Japan, Working Papers [SDES-2025-11](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2025-11.pdf), Kochi University of Technology, School of Economics and Management, 2025.
 
-10. Husniddin, S., [**Islam, M.**]{.underline}, and Kotani, K. How does the number of water users in a land reform matter for irrigation water availability? Working Papers [SDES-2023-5](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2023-5.pdf), Kochi University of Technology, School of Economics and Management, 2023.
+10. [**Islam, M.**]{.underline}, Hagimoto, N., Timilsina, R., and Kotani, K. Accountability for future generations, Working Papers [SDES-2025-10](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2025-10.pdf), Kochi University of Technology, School of Economics and Management, 2025.
 
-11. Husniddin, S., [**Islam, M.**]{.underline}, and Kotani, K. Does the reorganization of large agricultural farms decrease irrigation water availability? A case study of Tajikistan, Working Papers [SDES-2022-3](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2022-3.pdf), Kochi University of Technology, School of Economics and Management, 2022.
+11. Ovsiannikov, K., [**Islam, M.**]{.underline}, and Kotani, K. Median voting and intergenerational sustainability under intragenerational inequality, Working Papers [SDES-2025-7](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2025-7.pdf), Kochi University of Technology, School of Economics and Management, 2025.
 
-12. [**Islam, M.**]{.underline}, and Kotani, K. Who perceive seasonality change? A case of the Meghna basin, Bangladesh, Working Papers [SDES-2020-15](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2020-15.pdf), Kochi University of Technology, School of Economics and Management, 2020.
+12. Asma, K., [**Islam, M.**]{.underline}, Saijo, T., and Kotani, K. A future design social experiment for sustainable agricultural production, Working Papers [SDES-2025-3](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2025-3.pdf), Kochi University of Technology, School of Economics and Management, 2025.
 
-13. [**Islam, M.**]{.underline}, and Kotani, K. Six or four seasons? An evidence for seasonal change in Bangladesh, Working Papers [SDES-2014-11](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2014-11.pdf), Kochi University of Technology, School of Economics and Management, 2014.
+13. Nasu, Y., Tawhidul, I., [**Islam, M.**]{.underline}, and Kotani, K. Intragenerational inequality and intergenerational sustainability, Working Papers [SDES-2024-7](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2024-7.pdf), Kochi University of Technology, School of Economics and Management, 2024.
 
-14. [**Islam, M.**]{.underline}, and Kotani, K. Six or four seasons? Perceptions of climatic changes and people's cooperative attitudes toward food protection in Bangladesh. Working Paper [EMS-2013-06](https://www.iuj.ac.jp/research/workingpapers/EMS_2013_06.pdf), International University of Japan, Economics & Management Series, 2013.
+14. Rahman, M., Asma, K., [**Islam, M.**]{.underline}, and Kotani, K. Drivers for sustainable food purchase intentions: Prosocial attitudes for future generations and environmental concerns, Working Papers [SDES-2024-5](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2024-5.pdf), Kochi University of Technology, School of Economics and Management, 2024.
+
+15. Rahman, M., Asma, K., [**Islam, M.**]{.underline}, Saijo, T., and Kotani, K. Does future design induce people to make a persistent change to sustainable food consumption?, Working Papers [SDES-2024-4](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2024-4.pdf), Kochi University of Technology, School of Economics and Management, 2024.
+
+16. Husniddin, S., [**Islam, M.**]{.underline}, and Kotani, K. Farm sizes and adaptation responses to climate change in agriculture: A reflection of Tajikistan’s farming culture and history. Working Papers [SDES-2024-2](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2024-2.pdf), Kochi University of Technology, School of Economics and Management, 2024.
+
+17. Husniddin, S., [**Islam, M.**]{.underline}, and Kotani, K. How does the number of water users in a land reform matter for irrigation water availability? Working Papers [SDES-2023-5](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2023-5.pdf), Kochi University of Technology, School of Economics and Management, 2023.
+
+18. Husniddin, S., [**Islam, M.**]{.underline}, and Kotani, K. Does the reorganization of large agricultural farms decrease irrigation water availability? A case study of Tajikistan, Working Papers [SDES-2022-3](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2022-3.pdf), Kochi University of Technology, School of Economics and Management, 2022.
+
+19. [**Islam, M.**]{.underline}, and Kotani, K. Who perceive seasonality change? A case of the Meghna basin, Bangladesh, Working Papers [SDES-2020-15](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2020-15.pdf), Kochi University of Technology, School of Economics and Management, 2020.
+
+20. [**Islam, M.**]{.underline}, and Kotani, K. Six or four seasons? An evidence for seasonal change in Bangladesh, Working Papers [SDES-2014-11](http://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2014-11.pdf), Kochi University of Technology, School of Economics and Management, 2014.
+
+21. [**Islam, M.**]{.underline}, and Kotani, K. Six or four seasons? Perceptions of climatic changes and people's cooperative attitudes toward food protection in Bangladesh. Working Paper [EMS-2013-06](https://www.iuj.ac.jp/research/workingpapers/EMS_2013_06.pdf), International University of Japan, Economics & Management Series, 2013.
 
 ### Policy reports (peer-review)
 
