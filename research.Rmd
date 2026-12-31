@@ -133,7 +133,7 @@ knitr::opts_chunk$set(message=FALSE,warning=FALSE, cache=TRUE)
 
 ### Working papers
 
-Please find my working papers from [RePEc](https://ideas.repec.org/s/kch/wpaper.html) and [Social Design Engineering Series (SDES)](https://www.souken.kochi-tech.ac.jp/seido/workingpaper.html).
+Please find my working papers from [RePEc](https://ideas.repec.org/s/kch/wpaper.html) and [Social Design Engineering Series (SDES)](https://www.kutrifd.com/kut-sdes-working-papers).
 
 1.  Htike, M., [**Islam, M.**]{.underline}, and Kakinaka, M. Green innovation and carbon emissions in manufacturing and construction: Heterogeneous associations across advanced and emerging economies, Working Papers [SDES-2026-12](https://www.souken.kochi-tech.ac.jp/seido/wp/SDES-2026-12.pdf), Kochi University of Technology, School of Economics and Management, 2026.
 
